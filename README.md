@@ -46,17 +46,17 @@ Es gratis y de código cerrado en este repositorio — ver la sección de
    `aarch64` → `arm64`, `armv7l` → `armhf`.
 
 2. **Descargá el `.deb`** desde la terminal, con el comando de tu
-   arquitectura (versión actual: **v0.5.0**):
+   arquitectura (versión actual: **v0.5.1**):
 
    ```bash
    # amd64 — PC o servidor (Intel/AMD, 64 bits)
-   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.0/surekey_0.5.0_amd64.deb
+   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.1/surekey_0.5.1_amd64.deb
 
    # arm64 — Raspberry Pi 4 o 5 con sistema de 64 bits
-   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.0/surekey_0.5.0_arm64.deb
+   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.1/surekey_0.5.1_arm64.deb
 
    # armhf — Raspberry Pi más antigua, o sistema de 32 bits
-   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.0/surekey_0.5.0_armhf.deb
+   curl -fLO https://github.com/Arnulfodg/surekey-instaladores/releases/download/v0.5.1/surekey_0.5.1_armhf.deb
    ```
 
    El archivo queda en la carpeta donde corriste el comando. Si preferís
